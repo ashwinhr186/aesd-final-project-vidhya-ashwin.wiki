@@ -18,6 +18,9 @@ The primary objective of this Home Security System project is to design and impl
 * Establish socket communication to notify the host system of entry events.
 * Design a user-friendly interface for managing authorized users.
 
+### Block Diagram
+
+
 ## Target build System
 
 We are using Buildroot as the build system in our project.
@@ -54,11 +57,11 @@ Buildroot Repository will be hosted at [here](https://github.com/cu-ecen-aeld/fi
 Source code related to fingerprint scanning, passcode detection and LCD display will be hosted [here](https://github.com/cu-ecen-aeld/final-project-ashwinhr186)
 
 ## Group Overview
-[Ashwin Ravindra](mailto:asra7156@colorado.edu)(Email : [asra7156@colorado.edu](mailto:asra7156@colorado.edu))
+[Ashwin Ravindra](mailto:asra7156@colorado.edu)(Email : [asra7156@colorado.edu](mailto:asra7156@colorado.edu)) - Embedded Firmware Engineer
 * Socket Application
 * Fingerprint sensor interface
 
-[Vidhya Palaniappan](mailto:vipa4058@colorado.edu)(Email : [vipa4058@colorado.edu](mailto:vipa4058@colorado.edu))
+[Vidhya Palaniappan](mailto:vipa4058@colorado.edu)(Email : [vipa4058@colorado.edu](mailto:vipa4058@colorado.edu)) - Embedded Firmware Engineer
 * LCD Interface
 * Keypad Interface
 
