@@ -61,8 +61,9 @@ Source code related to fingerprint scanning, passcode detection and LCD display 
 * LCD Interface
 * Keypad Interface
 
+## Project Schedule
 
-
+Schedule can be viewed [here[(https://github.com/users/ashwinhr186/projects/8/views/1)
 
 
 
