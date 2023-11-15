@@ -63,7 +63,7 @@ Source code related to fingerprint scanning, passcode detection and LCD display 
 
 ## Project Schedule
 
-Schedule can be viewed [here[(https://github.com/users/ashwinhr186/projects/8/views/1)
+Schedule can be viewed [here](https://github.com/users/ashwinhr186/projects/8/views/1)
 
 
 
