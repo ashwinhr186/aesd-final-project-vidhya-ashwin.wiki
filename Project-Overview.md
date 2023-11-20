@@ -48,9 +48,9 @@ We are using Raspberry Pi 3 (Model B+) for our project
 N/A
 
 ## Source Code Organization
-Buildroot Repository will be hosted at [here](https://github.com/cu-ecen-aeld/final-project-vidhyapalaniappan)
+Buildroot Repository will be hosted at [here](https://github.com/cu-ecen-aeld/final-project-ashwinhr186)
 
-Source code related to fingerprint scanning, passcode detection and LCD display will be hosted [here](https://github.com/cu-ecen-aeld/final-project-ashwinhr186)
+Source code related to fingerprint scanning, passcode detection and LCD display will be hosted [here](https://github.com/cu-ecen-aeld/final-project-vidhyapalaniappan)
 
 ## Group Overview
 [Ashwin Ravindra](mailto:asra7156@colorado.edu)(Email : [asra7156@colorado.edu](mailto:asra7156@colorado.edu)) - Embedded Firmware Engineer
