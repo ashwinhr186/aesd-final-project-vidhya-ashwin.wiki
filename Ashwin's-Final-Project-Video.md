@@ -14,14 +14,14 @@ This video demonstrates:
     * Send appropriate messages to server through socket communication
 
 # Challenges
-Enabling python3 on buildroot
-Figuring out how to add python packages in buildroot
-Calling a C based program from a python script
-Configuring static ip address on eth0 on RPi permanently
+* Enabling python3 on buildroot
+* Figuring out how to add python packages in buildroot
+* Calling a C based program from a python script
+* Configuring static ip address on eth0 on RPi permanently
 
 # Lessons Learned
-How to add python packages in buildroot
-Enabling GPIO on RPi using buildroot
-Writing a server client socket communication in python
-Learnt a way to call C program from python sript
-Understand the overall build process in buildroot  
+* How to add python packages in buildroot
+* Enabling GPIO on RPi using buildroot
+* Writing a server client socket communication in python
+* Learnt a way to call C program from python sript
+* Understand the overall build process in buildroot  
