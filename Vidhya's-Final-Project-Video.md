@@ -4,13 +4,16 @@ This page provides an overview of Vidhya's contribution to the AESD Final Projec
 
 # Video Outline
 
-Link to demo video can be found here : Link
+Link to demo video can be found here :[Link](https://drive.google.com/file/d/1wLsH7WrZFA9m0cyTmtEaWKZFwf2Eq-w2/view?usp=drive_link)
 * Project Overview
 * Objective
 * Goals
+* Block diagram
+* Flow chart
 * Buildroot Setup
 * Hardware Setup
-* Individual modules used
+* Individual modules 
+* Challenges faced
 * Functional Demo
 
 # Challenges
