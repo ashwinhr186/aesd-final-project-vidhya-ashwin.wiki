@@ -16,3 +16,47 @@ These steps allow you to enable USB to Serial Communication between a Raspberry 
 1. Inside buildroot submodule, enter buildroot menuconfig options.
 
 `cd /buildroot && make menuconfig`
+
+2. Navigate to Target Packages > Hardware Handling > Firmware > USB to Serial Firmware > Enable USB TI 3410/5052 Serial Firmware
+
+**Target Packages**
+
+![Target Packages](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/4d22c9f0-dc68-4abf-a195-97cfc518ed39)
+
+**Hardware Handling**
+
+![Hardware Handling](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/44df5fd5-c528-451d-942a-850ca24b7b8e)
+
+**Firmware**
+
+![Firmware](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/9042ee3b-0072-4f5c-9571-b086fb2f401f)
+
+
+**USB to Serial Firmware**
+
+![USB to Serial Firmware](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/c1e69927-de61-46dc-9a98-9497ad8e95d9)
+
+
+**Enable TI 3140/5042 Serial Firmware**
+
+![USB TI 3410 Serial Firmware](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/c67ceda6-a97f-4486-ab8c-98cf3cb3fa16)
+
+
+3. Now exit buildroot menuconfig and enter linux menuconfig
+`make linux-menuconfig`
+
+4. Navigate to Linux Device Drivers > Linux USB Support > Linux USB Serial Converter Support
+
+**Linux Device Drivers**
+
+![Linux Device Drivers](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/dd3274fd-c475-40be-baee-a8d0b2dd0b38)
+
+**Linux USB Support**
+
+![Linux USB Support](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/9e312f16-ba7e-4f81-8166-9c86ab9eb82a)
+
+
+**Linux USB Serial Converter Support**
+
+![Linux USB Serial Converter Support](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/f7a6679a-6040-4695-ae23-ae72ed04ed92)
+
