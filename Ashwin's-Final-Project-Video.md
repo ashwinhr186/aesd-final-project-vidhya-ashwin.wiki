@@ -3,7 +3,7 @@
 This page provides an overview of Ashwin Ravindra's Contribution to the AESD Final Project
 
 # Video Outline
-Link to the video
+Link[https://drive.google.com/file/d/1zcxLCM5rfwB9GuFbnTWp0SibTgsdNkJo/view?usp=sharing] to the video
 
 This video demonstrates:
 * Bringing up the Raspberry Pi using the image built from buildroot
