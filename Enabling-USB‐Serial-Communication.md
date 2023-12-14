@@ -43,6 +43,7 @@ These steps allow you to enable USB to Serial Communication between a Raspberry 
 
 
 3. Now exit buildroot menuconfig and enter linux menuconfig
+
 `make linux-menuconfig`
 
 4. Navigate to Linux Device Drivers > Linux USB Support > Linux USB Serial Converter Support
@@ -60,3 +61,6 @@ These steps allow you to enable USB to Serial Communication between a Raspberry 
 
 ![Linux USB Serial Converter Support](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/123559646/f7a6679a-6040-4695-ae23-ae72ed04ed92)
 
+5. Ensure the below package is enabled in the defconfig before building the image
+
+`BR2_PACKAGE_LINUX_FIRMWARE_USB_SERIAL_TI=y`
