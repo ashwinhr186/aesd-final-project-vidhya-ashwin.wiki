@@ -17,8 +17,8 @@ I am going to choose the latest version here.
 * Add 3 files within this newly created folder. 
 
 1. Config.in
-2.python_packagename.hash
-3.python_packagename.mk
+2. python_packagename.hash
+3. python_packagename.mk
 
 eg:
 1. Config.in
