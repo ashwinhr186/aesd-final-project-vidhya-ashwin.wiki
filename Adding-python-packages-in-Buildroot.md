@@ -81,10 +81,20 @@ remove the tar.gz at the end - https://files.pythonhosted.org/packages/3f/73/236
 After making the necessary changes,
 * Add this python package in makemenu->external options
 * Also add the python package in base_external/Config.in
- eg: source "$BR2_EXTERNAL_project_base_PATH/package/python-pyfingerprint/Config.in"
+ For eg: 
+```
+source "$BR2_EXTERNAL_project_base_PATH/package/python-pyfingerprint/Config.in"
+```
 
 **Step 7:**
-* do a ./save-menuconfig followed by a ./build.sh
+* do
+```
+./save-menuconfig
+```
+ followed by
+```
+./build.sh
+```
 * verify that the python package is added in config/defconfig file. You are good to go!
 
 
