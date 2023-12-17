@@ -9,7 +9,7 @@ This wiki page walks through the detailed steps of a adding python packages on b
 For example, let us add a package called **pyfingerprint**
 
 ![image](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/111988668/d5916f56-5581-48fb-9706-5d7b8ddd6d45)
-I am going to choose the latest version here. 
+We are going to choose the latest version here. 
 
 **Step 2:**
 * Once you make sure that the python package you are looking for is available, create a folder in base_external/package
