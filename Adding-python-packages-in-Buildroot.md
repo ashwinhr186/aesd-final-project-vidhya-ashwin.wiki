@@ -6,7 +6,7 @@ This wiki page walks through the detailed steps of a adding python packages on b
 **Step 1:** Locate the python package that you wish to add from this website
 [python package](https://pypi.org/)
 
-For example, let us add a package called PyFingerprint
+For example, let us add a package called **pyfingerprint**
 
 ![image](https://github.com/ashwinhr186/aesd-final-project-vidhya-ashwin/assets/111988668/d5916f56-5581-48fb-9706-5d7b8ddd6d45)
 I am going to choose the latest version here. 
