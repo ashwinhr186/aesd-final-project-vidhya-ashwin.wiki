@@ -3,7 +3,7 @@ This wiki page walks through the detailed steps of a adding python packages on b
 
 # Steps
 
-**Step 1:** Locate the python package which you wish to add in this website
+**Step 1:** Locate the python package that you wish to add from this website
 [python package](https://pypi.org/)
 
 For example, let us add a package called PyFingerprint
