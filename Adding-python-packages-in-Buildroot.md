@@ -1,7 +1,7 @@
 # Overview
 This wiki page walks through the detailed steps of a adding python packages on buildroot
 
-#Steps
+# Steps
 
 **Step 1:** Locate the python package which you wish to add in this website
 [python package](https://pypi.org/)
